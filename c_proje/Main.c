@@ -32,24 +32,30 @@ int main()
     struct teknisyen t1,t2,t3,t4;
 
     int algoritmasecim;
+    int secim;
+
     printf("Algoritma seciniz \n 1-Shortest Job \n 2-Priority \n 3-Round Robin \n 4-Kendi Algoritmaniz \nSeciminiz: ");
     scanf("%d", &algoritmasecim);   
 
     switch(algoritmasecim){
         case 1:
-            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.");           
-            
+            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.\n");           
+            scanf("%d", &secim);      
+
             break;
         case 2:
-            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.");           
+            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.\n");           
+            scanf("%d", &secim);      
          
             break;
         case 3:
-            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.");           
+            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.\n");           
+            scanf("%d", &secim);      
 
             break;
         case 4:
-            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.");           
+            printf("1-Algoritma sec veya degistir.\n2-Tum gorevleri listele.\n3-Gorevleri durumuna gore listele.\n4-Gorev ID ile sorgula\n5-Teknisyenlerin durumunu goster.\n6-Zamani bir birim ilerlet.\n7-Zamani N birim ilerlet.\n8-Belirli bir zamana git.\n9-Istatistikleri goster.\n10-Simulasyonu sifirla.\n11-Cikis.\n");           
+            scanf("%d", &secim);      
 
             break;
         default:
